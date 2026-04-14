@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="12ececd7-78b4-4e15-bbfb-1e00a495f12c">
+  <producedTypes>
+    <objectType typeId="386397b9-bbda-47cc-8cce-ced809ef5835" valueTypeId="6947dd7d-ddb3-4512-a5cf-bca968337803"/>
+    <refType typeId="2a3274ab-186e-42a7-b0db-34a1f88ccaa4" valueTypeId="d608eb6d-4446-4330-9f04-b0c7dbdb4115"/>
+    <selectionType typeId="65002aa2-ed04-4292-966c-fc9ba8809545" valueTypeId="ac137409-e30b-44a3-8e41-e4025aabdac7"/>
+    <listType typeId="40564632-a750-4549-9302-807206ce7915" valueTypeId="830e5cc0-6b54-4723-bbc9-24fbae5066df"/>
+    <managerType typeId="b8692412-dfff-4cd7-94c1-ce124ec3660a" valueTypeId="4504722d-fe02-4006-b66b-1c3165d0b36d"/>
+  </producedTypes>
+  <name>Должность</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должность</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Должность.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Должность.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
